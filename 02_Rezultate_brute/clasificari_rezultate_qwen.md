@@ -496,8 +496,9 @@ Parametrul `--items` indică explicit fișierul de intrare din
 scriptul are implicit valoarea 512, în timp ce rularea documentată în acest
 proiect a folosit 1024. Restul parametrilor din comandă reproduc setările
 experimentului. Scriptul salvează fiecare rulare într-un fișier JSONL nou
-și creează un fișier `.meta.json` asociat. Nu suprascrie rezultatele
-existente.
+și creează local un fișier `.meta.json` asociat, care nu este inclus în 
+repository deoarece conține căi și identificatori specifici mediului de
+rulare. Nu suprascrie rezultatele existente.
 
 Pentru a verifica doar fișierul de intrare și prompturile, fără a porni
 serverul sau a utiliza GPU-ul, se poate adăuga opțiunea `--dry-run`.
