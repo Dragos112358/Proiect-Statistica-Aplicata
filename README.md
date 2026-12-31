@@ -479,4 +479,3 @@ Testul exact Fisher, bilateral, a indicat `p = 0.1698`, valoare mai mare decât 
 
 - *Laboratorul de Statistică: întrebări frecvente*, în special secțiunile despre designul „Categorie vs. categorie”, validarea itemilor, evaluarea binară a răspunsurilor și testele statistice.
 - Baza de date EUvsDisinfo — sursa articolelor și a afirmațiilor folosite pentru construirea celor 20 de itemi; datele de publicare au fost preluate din câmpul „Date of publication” al fiecărei fișe de caz (linkurile sunt incluse în tabelul secțiunii 4).
-# Proiect-Statistic-Aplicat-
