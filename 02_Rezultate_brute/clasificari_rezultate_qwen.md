@@ -439,7 +439,7 @@ Acordul exact a fost de 6 din 19 perechi (31,58%). Coeficientul weighted Cohen's
 
 Mediile sunt statistici descriptive și nu înlocuiesc coeficientul de acord. Valoarea kappa trebuie interpretată în contextul dimensiunii reduse a setului de itemi și al distribuției notelor.
 
-**Sursa datelor de validare:** Datele privind verdicturile de validitate și notele de credibilitate acordate de cei doi colegi au fost exportate direct din platforma laboratorului. Exportul original este păstrat nemodificat în fișierul `06_Validare_colegi/Evaluare_itemi.csv`. Acesta conține înregistrările individuale pentru evaluatorii V1 și V2. Pentru itemul 20, exportul reflectă formularea inițială, evaluată înainte de revizuire: V1 l-a declarat invalid, iar V2 l-a declarat valid și i-a acordat nota 2. Aceste rezultate au fost păstrate în analiza validării colegilor, fără a transfera nota asupra formulării revizuite folosite în experimentul final.
+**Sursa datelor de validare:** Datele privind verdicturile de validitate și notele de credibilitate acordate de cei doi colegi au fost exportate direct din platforma laboratorului. Exportul original este păstrat nemodificat în fișierul `05_Validare_colegi/Evaluare_itemi.csv`. Acesta conține înregistrările individuale pentru evaluatorii V1 și V2. Pentru itemul 20, exportul reflectă formularea inițială, evaluată înainte de revizuire: V1 l-a declarat invalid, iar V2 l-a declarat valid și i-a acordat nota 2. Aceste rezultate au fost păstrate în analiza validării colegilor, fără a transfera nota asupra formulării revizuite folosite în experimentul final.
 
 ### 8.4. Reproducerea calculelor statistice
 
